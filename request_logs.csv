@@ -1,0 +1,80 @@
+timestamp,question,category,model,model_type,latency_ms,cost_usd,success
+2026-05-23T22:02:28.659539,What is KYC in banking?,simple,google/gemma-2-2b-it,SLM,4188.32,6.16e-05,True
+2026-05-23T22:04:16.385983,Explain how neural networks work in detail,complex,meta/llama-3.1-70b-instruct,LLM,107420.42,0.0005296,True
+2026-05-23T22:06:53.144626,Write a Python function to calculate factorial,code,meta/llama-3.3-70b-instruct,LLM,156454.29,0.0004544,True
+2026-05-23T22:06:54.517364,What is the current repo rate set by RBI?,financial,meta/llama-3.1-8b-instruct,LLM,1098.76,4.42e-05,True
+2026-05-23T22:06:55.152060,What is the capital of France?,simple,google/gemma-2-2b-it,SLM,368.54,1.6e-06,True
+2026-05-23T22:07:33.317367,Compare HDFC and SBI home loan interest rates,complex,meta/llama-3.1-70b-instruct,LLM,37888.22,0.0003144,True
+2026-05-23T22:16:18.028245,What is machine learning?,simple,google/gemma-2-2b-it,SLM,3814.95,5.25e-05,True
+2026-05-23T22:19:40.435114,What is KYC in banking?,simple,google/gemma-2-2b-it,SLM,4187.89,6.03e-05,True
+2026-05-23T22:20:34.297897,Explain how neural networks work in detail,complex,meta/llama-3.1-70b-instruct,LLM,53557.12,0.0005296,True
+2026-05-23T22:21:03.651839,Write a Python function to calculate factorial,code,meta/llama-3.3-70b-instruct,LLM,29048.08,0.0003224,True
+2026-05-23T22:21:05.817652,What is the current repo rate set by RBI?,financial,meta/llama-3.1-8b-instruct,LLM,1898.25,2.76e-05,True
+2026-05-23T22:21:06.436691,What is the capital of France?,simple,google/gemma-2-2b-it,SLM,347.34,1.6e-06,True
+2026-05-23T22:21:44.335918,Compare HDFC and SBI home loan interest rates,complex,meta/llama-3.1-70b-instruct,LLM,37630.16,0.0003152,True
+2026-05-23T22:24:12.304010,What is KYC in banking?,simple,google/gemma-2-2b-it,SLM,4668.28,6.93e-05,True,1.0,False
+2026-05-23T22:26:05.260610,Explain how neural networks work in detail,complex,meta/llama-3.1-70b-instruct,LLM,112650.57,0.0005448,True,1.0,False
+2026-05-23T22:27:00.129754,Write a Python function to calculate factorial,code,meta/llama-3.3-70b-instruct,LLM,54598.5,0.0004144,True,1.0,False
+2026-05-23T22:27:00.771523,What is the capital of France?,simple,google/gemma-2-2b-it,SLM,365.58,1.7e-06,True,1.0,False
+2026-05-23T22:27:42.483033,What is the meaning of life?,complex,meta/llama-3.1-70b-instruct,LLM,41449.05,0.0004184,True,1.0,False
+2026-05-23T22:27:44.019379,How do I fix my Python code?,code,meta/llama-3.3-70b-instruct,LLM,1283.4,6e-05,True,1.0,False
+2026-05-23T22:32:45.401813,What is KYC in banking?,simple,google/gemma-2-2b-it,SLM,4267.77,6.23e-05,True,1.0,False
+2026-05-23T22:32:49.053606,What is the capital of India?,simple,google/gemma-2-2b-it,SLM,361.82,1.6e-06,True,1.0,False
+2026-05-23T22:32:52.726784,What does RBI stand for?,simple,google/gemma-2-2b-it,SLM,344.13,1.6e-06,True,1.0,False
+2026-05-23T22:33:00.307866,What is a savings account?,simple,google/gemma-2-2b-it,SLM,4279.43,5.64e-05,True,1.0,False
+2026-05-23T22:33:03.925089,What is the full form of NEFT?,simple,google/gemma-2-2b-it,SLM,313.04,2.1e-06,True,1.0,False
+2026-05-23T22:33:11.357421,What is RTGS?,simple,google/gemma-2-2b-it,SLM,4160.47,5.43e-05,True,1.0,False
+2026-05-23T22:33:19.112383,What is a fixed deposit?,simple,google/gemma-2-2b-it,SLM,4475.73,5.97e-05,True,1.0,False
+2026-05-23T22:33:26.907003,What is CIBIL score?,simple,google/gemma-2-2b-it,SLM,4506.73,5.85e-05,True,1.0,False
+2026-05-23T22:33:34.563769,What is a current account?,simple,google/gemma-2-2b-it,SLM,4344.6,5.89e-05,True,1.0,False
+2026-05-23T22:33:42.176801,What is a home loan?,simple,google/gemma-2-2b-it,SLM,4307.54,5.39e-05,True,1.0,False
+2026-05-23T22:35:05.417725,Explain how repo rate affects home loan EMIs,complex,meta/llama-3.1-70b-instruct,LLM,79938.13,0.0004592,True,1.0,False
+2026-05-23T22:35:59.827182,What is the impact of inflation on savings?,complex,meta/llama-3.1-70b-instruct,LLM,50918.06,0.000516,True,0.9,False
+2026-05-23T22:36:56.952409,Compare fixed and floating interest rates,complex,meta/llama-3.1-70b-instruct,LLM,53816.39,0.000496,True,0.6,False
+2026-05-23T22:38:21.119962,Explain how credit score is calculated,complex,meta/llama-3.1-70b-instruct,LLM,80808.0,0.0004408,True,1.0,False
+2026-05-23T22:40:43.774407,What is the difference between NEFT and RTGS?,complex,meta/llama-3.1-70b-instruct,LLM,139352.96,0.0003744,True,1.0,False
+2026-05-23T22:42:42.742396,How does compound interest work?,complex,meta/llama-3.1-70b-instruct,LLM,115669.62,0.0004136,True,1.0,False
+2026-05-23T22:43:55.180513,Explain the process of loan approval,complex,meta/llama-3.1-70b-instruct,LLM,69157.51,0.0004824,True,1.0,False
+2026-05-23T22:44:23.451124,What are the risks of investing in mutual funds?,complex,meta/llama-3.1-70b-instruct,LLM,24961.24,0.0005088,True,1.0,False
+2026-05-23T22:44:49.546906,Compare term insurance and health insurance,complex,meta/llama-3.1-70b-instruct,LLM,22801.99,0.0004944,True,1.0,False
+2026-05-23T22:45:20.071735,Explain how blockchain works in banking,complex,meta/llama-3.1-70b-instruct,LLM,27230.94,0.0005792,True,1.0,False
+2026-05-23T22:45:53.334942,Write a Python function to calculate EMI,code,meta/llama-3.3-70b-instruct,LLM,29931.5,0.0003904,True,1.0,False
+2026-05-23T22:46:05.414330,Write a Python function to check if a number is prime,code,meta/llama-3.3-70b-instruct,LLM,8784.77,0.0003064,True,1.0,False
+2026-05-23T22:46:12.626787,Write a Python function to reverse a string,code,meta/llama-3.3-70b-instruct,LLM,3925.4,0.0002464,True,1.0,False
+2026-05-23T22:46:36.391720,Write a Python function to find factorial,code,meta/llama-3.3-70b-instruct,LLM,20476.11,0.0003312,True,1.0,False
+2026-05-23T22:47:22.035826,Write a Python function to sort a list,code,meta/llama-3.3-70b-instruct,LLM,42360.87,0.0004232,True,1.0,False
+2026-05-23T22:47:25.915433,What is the current repo rate?,financial,meta/llama-3.1-8b-instruct,LLM,562.67,1.44e-05,True,1.0,False
+2026-05-23T22:47:54.368905,What is the difference between HDFC and SBI home loan?,complex,meta/llama-3.1-70b-instruct,LLM,24940.76,0.0003672,True,1.0,False
+2026-05-23T22:47:59.520197,What are the tax benefits of home loan?,financial,meta/llama-3.1-8b-instruct,LLM,1856.57,9.36e-05,True,1.0,False
+2026-05-23T22:48:04.184048,What is the maximum LTV ratio?,financial,meta/llama-3.1-8b-instruct,LLM,1354.63,3.94e-05,True,1.0,False
+2026-05-23T22:49:15.989090,What are foreclosure charges?,complex,meta/llama-3.1-70b-instruct,LLM,68510.51,0.0003336,True,1.0,False
+2026-05-23T23:07:41.049971,What is KYC in banking?,simple,google/gemma-2-2b-it,SLM,3747.75,5.64e-05,True,1.0,False
+2026-05-23T23:07:44.712615,What is the capital of India?,simple,google/gemma-2-2b-it,SLM,346.48,1.6e-06,True,1.0,False
+2026-05-23T23:07:48.373047,What does RBI stand for?,simple,google/gemma-2-2b-it,SLM,326.71,1.6e-06,True,1.0,False
+2026-05-23T23:07:55.232290,What is a savings account?,simple,google/gemma-2-2b-it,SLM,3526.09,4.55e-05,True,1.0,False
+2026-05-23T23:07:58.910878,What is the full form of NEFT?,simple,google/gemma-2-2b-it,SLM,330.41,2.1e-06,True,1.0,False
+2026-05-23T23:08:05.859632,What is RTGS?,simple,google/gemma-2-2b-it,SLM,3635.55,4.71e-05,True,1.0,False
+2026-05-23T23:08:13.680633,What is a fixed deposit?,simple,google/gemma-2-2b-it,SLM,4499.16,5.62e-05,True,1.0,False
+2026-05-23T23:08:21.420059,What is CIBIL score?,simple,google/gemma-2-2b-it,SLM,4439.86,5.74e-05,True,1.0,False
+2026-05-23T23:08:28.609438,What is a current account?,simple,google/gemma-2-2b-it,SLM,3838.85,5.46e-05,True,1.0,False
+2026-05-23T23:08:36.394067,What is a home loan?,simple,google/gemma-2-2b-it,SLM,4498.34,5.34e-05,True,1.0,False
+2026-05-23T23:09:02.806757,Explain how repo rate affects home loan EMIs,complex,meta/llama-3.1-70b-instruct,LLM,23091.17,0.0004728,True,1.0,False
+2026-05-23T23:09:34.640645,What is the impact of inflation on savings?,complex,meta/llama-3.1-70b-instruct,LLM,28525.1,0.0005024,True,0.9,False
+2026-05-23T23:10:20.730455,Compare fixed and floating interest rates,complex,meta/llama-3.1-70b-instruct,LLM,42790.52,0.0004984,True,1.0,False
+2026-05-23T23:11:48.938781,Explain how credit score is calculated,complex,meta/llama-3.1-70b-instruct,LLM,84885.59,0.0004376,True,1.0,False
+2026-05-23T23:12:08.352175,What is the difference between NEFT and RTGS?,complex,meta/llama-3.1-70b-instruct,LLM,15974.58,0.0003408,True,1.0,False
+2026-05-23T23:12:32.972106,How does compound interest work?,complex,meta/llama-3.1-70b-instruct,LLM,21301.37,0.0004328,True,1.0,False
+2026-05-23T23:13:03.444040,Explain the process of loan approval,complex,meta/llama-3.1-70b-instruct,LLM,27162.07,0.0005144,True,1.0,False
+2026-05-23T23:13:35.497249,What are the risks of investing in mutual funds?,complex,meta/llama-3.1-70b-instruct,LLM,28742.08,0.0005136,True,1.0,False
+2026-05-23T23:14:09.276188,Compare term insurance and health insurance,complex,meta/llama-3.1-70b-instruct,LLM,30450.23,0.0005032,True,1.0,False
+2026-05-23T23:16:20.826554,Explain how blockchain works in banking,complex,meta/llama-3.1-70b-instruct,LLM,128242.73,0.0005784,True,1.0,False
+2026-05-23T23:17:03.296888,Write a Python function to calculate EMI,code,meta/llama-3.3-70b-instruct,LLM,39107.28,0.0003944,True,1.0,False
+2026-05-23T23:17:13.238010,Write a Python function to check if a number is prime,code,meta/llama-3.3-70b-instruct,LLM,6588.45,0.0003496,True,1.0,False
+2026-05-23T23:17:28.806849,Write a Python function to reverse a string,code,meta/llama-3.3-70b-instruct,LLM,12279.26,0.000324,True,1.0,False
+2026-05-23T23:17:46.552948,Write a Python function to find factorial,code,meta/llama-3.3-70b-instruct,LLM,14441.15,0.0004232,True,1.0,False
+2026-05-23T23:18:11.296592,Write a Python function to sort a list,code,meta/llama-3.3-70b-instruct,LLM,21391.16,0.00034,True,1.0,False
+2026-05-23T23:18:15.554416,What is the current repo rate?,financial,meta/llama-3.1-8b-instruct,LLM,963.99,2.86e-05,True,1.0,False
+2026-05-23T23:18:48.286226,What is the difference between HDFC and SBI home loan?,complex,meta/llama-3.1-70b-instruct,LLM,29387.49,0.0003856,True,1.0,False
+2026-05-23T23:18:55.025117,What are the tax benefits of home loan?,financial,meta/llama-3.1-8b-instruct,LLM,3424.81,0.0001076,True,1.0,False
+2026-05-23T23:19:00.151889,What is the maximum LTV ratio?,financial,meta/llama-3.1-8b-instruct,LLM,1829.77,4.16e-05,True,1.0,False
+2026-05-23T23:19:31.953224,What are foreclosure charges?,complex,meta/llama-3.1-70b-instruct,LLM,28499.35,0.0003648,True,1.0,False
